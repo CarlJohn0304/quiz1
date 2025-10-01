@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quizzer Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #b4e4e6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #98d7eb;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #1c9cf1;
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    .question label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .options {
+      margin-top: 10px;
+    }
+
+    .options label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: normal;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      font-size: 18px;
+      background-color: #217388;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button {
+      background-color: #217388;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Quizzer Webpage</h1>
+    <div class="question">
+    1. What is your name?<br>
+      <input type="text" name="q1">
+    </div>
+    <div class="question">
+      2. What is your favorite color?<br>
+      <input type="text" name="q2">
+    </div>
+    <div class="question">
+     3. How old are you?? <br>
+      <input type="text" name="q3">
+    </div>
+    <div class="question">
+      4.Where do you live?<br>
+      <input type="text" name="q4">
+    </div>
+    <div class="question">
+    5. what is your favorite subject in bsit?<br>
+      <div class="options">
+    <input type="radio" name="q5" value="HUMCOM"> HUMCOM <br> 
+    <input type="radio" name="q5" value="PROGIT"> PROGIT <br>
+    <input type="radio" name="q5" value="LITERA"> LITERA <br>
+    <input type="radio" name="q5" value="MATH"> MATH <br>
+      </div>
+    </div>
+    <div class="question">
+      6. What are common job roles for BSIT graduates?<br>
+      <div class="options">
+       <input type="radio" name="q6" value=". Software Developer"> Software Developer <br> 
+        <input type="radio" name="q6" value="NETWORKING"> NETWORKING<br> 
+        <input type="radio" name="q6" value="Database Administrator"> Database Administrator<br> 
+        <input type="radio" name="q6" value="IT Support Specialist"> IT Support Specialist<br> 
+      </div>
+    </div>
+    <div class="question">
+      7. What are the key responsibilities of a Network Administrator?<br> 
+      <div class="options">
+    <input type="radio" name="q7" value="Installing and configuring network hardware"> Installing and configuring network hardware<br> 
+    <input type="radio" name="q7" value="Writing software applications">Writing software applications<br> 
+    <input type="radio" name="q7" value="roubleshooting network connectivity issues">Troubleshooting network connectivity issues<br> 
+    <input type="radio" name="q7" value="Designing mobile apps"> Designing mobile apps <br> 
+      </div>
+    </div>
+
+
+    <div class="question">
+      8. Which of the following are programming languages?<br> 
+      <div class="options">
+        <input type="checkbox" name="q8" value="Python"> Python<br> 
+        <input type="checkbox" name="q8" value="HTML"> HTML<br> 
+        <input type="checkbox" name="q8" value="CSS"> CSS<br> 
+        <input type="checkbox" name="q8" value="JavaScript"> JavaScript<br> 
+    </div>
+    <div class="question">
+      9. Which of the following skills are essential for an IT Support Specialist?:<br> 
+      <div class="options">
+        <input type="checkbox" name="q9" value="Knowledge of multiple operating systems (e.g., Windows, macOS, Linux)">Knowledge of multiple operating systems (e.g., Windows, macOS, Linux)<br>
+        <input type="checkbox" name="q9" value="Ability to develop mobile applications"> Ability to develop mobile applications<br> 
+       <input type="checkbox" name="q9" value="Strong communication and troubleshooting skills"> Strong communication and troubleshooting skills<br> 
+        <input type="checkbox" name="q9" value="Experience with database management systems"> Experience with database management system<br> 
+      </div>
+    </div>
+    <div class="question">
+    10. Which are web browsers?</label>
+      <div class="options">
+        <input type="checkbox" name="q10" value="Chrome"> Chrome<br> 
+        <input type="checkbox" name="q10" value="Firefox"> Firefox<br> 
+        <input type="checkbox" name="q10" value="Safari"> Safari<br> 
+        <input type="checkbox" name="q10" value="Excel"> Excel<br> 
+    </div>
+
+    
+    <button type="submit">Submit Quiz</button>
+  </div>
+</body>
+</html>
